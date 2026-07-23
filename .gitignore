@@ -1,0 +1,15 @@
+# Configuration locale (contient les identifiants BD)
+config/config.php
+
+# Dépendances
+/vendor/
+node_modules/
+
+# Logs & temporaires
+*.log
+*.tmp
+.DS_Store
+
+# Uploads
+public/uploads/*
+!public/uploads/.gitkeep
